@@ -11329,3 +11329,9 @@ ul {
 .footer-logo-wrap .rukn-brand-name{color:#0b2341;font-size:.82rem}
 .footer-logo-wrap .rukn-brand-sub{font-size:.48rem;letter-spacing:.07em}
 @media(max-width:1199px){.footer-logo-wrap .rukn-brand-name{font-size:.78rem}.footer-logo-wrap .rukn-brand-sub{font-size:.47rem;letter-spacing:.06em}}
+
+/* RUKN fix v4 C14: Pages dropdown hover par khulta tha lekin click usay band
+   kar deta tha, is liye click par khula nazar nahi aata tha. Sirf nav Pages
+   dropdown: hover aur focus dono par list khuli rahe. */
+.menu-dropdown-wrapper:hover .w-dropdown-list,
+.menu-dropdown-wrapper:focus-within .w-dropdown-list{display:block}
