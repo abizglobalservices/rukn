@@ -1,26 +1,26 @@
 # Site Context, is site ki pakki maloomat
 
 ## Site
-Naam: RUKN repo, site branding abhi Igrant (rebrand hukm nahi aaya)
-Live link: https://abizglobalservices.github.io/rukn/?v=2
+Naam: Rukn Partners Shpk, tagline Your Trusted Partner in Albania
+Live link: https://abizglobalservices.github.io/rukn/?v=3
 Repo: https://github.com/abizglobalservices/rukn
 Platform/hosting: static HTML, GitHub Pages main branch root folder
 Deploy tareeqa: main par push, Pages auto build, unified ?v=N stamp
 Reference: https://igrant.webflow.io/home-pages/home-v1 (Webflow template, Flowzai)
 
 ## Pakki values, ye kabhi guess nahi hongi
-Phone/WhatsApp: template ka demo data hai, asal nahi
-Email: template ka demo data hai, asal nahi
-Address: template ka demo data hai, asal nahi
+Phone/WhatsApp: +355 68 219 8688
+Email: ruknpartners@gmail.com (Sardar ka faisla 2026-12-31)
+Address: Rruga Gjon Buzuku, Tirana, Albania (postcode profile par 1019 aur 1001 dono, site par baghair postcode)
 Qeematain: demo fees asal proof nahi
-Naam aur titles: Igrant template branding, badalna Sardar ka manual step
+Naam aur titles: Rukn Partners Shpk, logo asal YouTube profile photo se, rang navy/gold/green/cream
 
 ## Pages aur sections ka naqsha
 10 pages: home (index), about-us, services, visa, countries, contact-us, team, coaching, blog, career.
 49 linked detail pages Sardar ke faislay par exclude hain (2026-12-30, sirf 10 pages), un ke links 404 denge.
 
 ## Faislay jo ho chuke hain
-- Repo naam RUKN Sardar ne diya, sirf repo naam hai, rebrand nahi.
+- Repo naam RUKN Sardar ne diya. Rebrand hukm 2026-12-31, branding client ke FB/IG/YT links se.
 - Sirf 10 pages publish, 49 exclude (Sardar, 2026-12-30).
 - Forms 11 submission band, backend Sardar ko connect karna hai.
 - Licence confirm karna Sardar ka manual step, paid Webflow template ho sakti hai.
