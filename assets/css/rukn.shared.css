@@ -11335,3 +11335,11 @@ ul {
    dropdown: hover aur focus dono par list khuli rahe. */
 .menu-dropdown-wrapper:hover .w-dropdown-list,
 .menu-dropdown-wrapper:focus-within .w-dropdown-list{display:block}
+
+/* RUKN fix v4 C15: 992-1199px par About entry par ABOUT US label banner photo
+   ke oopar transparent pill mein aadha parha jata tha. Sirf isi section aur
+   width par label ko cream background do, animation waisi hi. */
+@media screen and (min-width:992px) and (max-width:1199px){
+  .section.about-v1 .title-grid-left{position:relative;z-index:5}
+  .section.about-v1 .taglines-wrap{background-color:#f8f4e8;box-shadow:0 1px 8px rgba(11,35,65,.18)}
+}
