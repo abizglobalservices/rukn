@@ -11334,7 +11334,7 @@ ul {
    kar deta tha, is liye click par khula nazar nahi aata tha. Sirf nav Pages
    dropdown: hover aur focus dono par list khuli rahe. */
 .menu-dropdown-wrapper:hover .w-dropdown-list,
-.menu-dropdown-wrapper:focus-within .w-dropdown-list{display:block}
+.menu-dropdown-wrapper:focus-within .w-dropdown-list{display:block!important}
 
 /* RUKN fix v4 C15: 992-1199px par About entry par ABOUT US label banner photo
    ke oopar transparent pill mein aadha parha jata tha. Sirf isi section aur
