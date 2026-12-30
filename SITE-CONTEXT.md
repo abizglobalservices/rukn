@@ -1,29 +1,29 @@
 # Site Context, is site ki pakki maloomat
 
-Ye file har round ke baad update hogi. Nayi chat pehle ye parhegi, taake client ki baat dobara samajhne mein ghalti na ho.
-
 ## Site
-Naam:
-Live link:
-Repo:
-Platform/hosting:
-Deploy tareeqa:
+Naam: RUKN repo, site branding abhi Igrant (rebrand hukm nahi aaya)
+Live link: https://abizglobalservices.github.io/rukn/?v=1
+Repo: https://github.com/abizglobalservices/rukn
+Platform/hosting: static HTML, GitHub Pages main branch root folder
+Deploy tareeqa: main par push, Pages auto build, unified ?v=N stamp
+Reference: https://igrant.webflow.io/home-pages/home-v1 (Webflow template, Flowzai)
 
 ## Pakki values, ye kabhi guess nahi hongi
-Phone/WhatsApp:
-Email:
-Address:
-Qeematain:
-Naam aur titles:
+Phone/WhatsApp: template ka demo data hai, asal nahi
+Email: template ka demo data hai, asal nahi
+Address: template ka demo data hai, asal nahi
+Qeematain: demo fees asal proof nahi
+Naam aur titles: Igrant template branding, badalna Sardar ka manual step
 
 ## Pages aur sections ka naqsha
-Client jo lafz bolta hai, us ka matlab yahan likho. Maslan client "oopar wala hissa" kahe to matlab hero section.
-- 
+10 pages: home (index), about-us, services, visa, countries, contact-us, team, coaching, blog, career.
+49 linked detail pages Sardar ke faislay par exclude hain (2026-12-30, sirf 10 pages), un ke links 404 denge.
 
 ## Faislay jo ho chuke hain
-Tareekh, faisla, kis ne kiya. Ye dobara nahi poochay jayenge.
-- 
+- Repo naam RUKN Sardar ne diya, sirf repo naam hai, rebrand nahi.
+- Sirf 10 pages publish, 49 exclude (Sardar, 2026-12-30).
+- Forms 11 submission band, backend Sardar ko connect karna hai.
+- Licence confirm karna Sardar ka manual step, paid Webflow template ho sakti hai.
 
 ## Ghaltiyon ka record
-Jo ghalti ek baar hui, yahan likho taake dobara na ho.
-- 
+- Workflow file (.github/workflows/change-check.yml) credential mein workflow scope na honay ki wajah se push nahi hui, jaali 7/8 Partly hai. Scope milte hi file push karni hai.

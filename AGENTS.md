@@ -14,3 +14,4 @@ Ye file repo ke andar hai. Jo bhi chat is site par kaam kare, pehle ye file parh
 10. Report gintee ke saath: kul, Done, Partly, Not done. Partly ko Done kabhi mat likho.
 11. Deploy sirf test pass aur Sardar ke phone check ke baad. ?v=N stamp lazmi.
 12. Kuch kharab ho to pehle restore, phir chotay qadam mein dobara.
+13. Global retry rule (Sardar, 2026-12-30): jo changes reh jayen ya Partly hon, un ko dobara approval ke baghair bar bar mukhtalif tareeqon se try karte raho jab tak saaray changes mukammal na hon. Rukna sirf wahan hai jahan asal client tafseel, asal link, qeemat ya faisla chahiye jo invent nahi ho sakta. Client ko bhejna, paisa kharch karna aur delete karna is rule mein shaamil nahi.
