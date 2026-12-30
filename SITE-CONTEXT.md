@@ -2,7 +2,7 @@
 
 ## Site
 Naam: RUKN repo, site branding abhi Igrant (rebrand hukm nahi aaya)
-Live link: https://abizglobalservices.github.io/rukn/?v=1
+Live link: https://abizglobalservices.github.io/rukn/?v=2
 Repo: https://github.com/abizglobalservices/rukn
 Platform/hosting: static HTML, GitHub Pages main branch root folder
 Deploy tareeqa: main par push, Pages auto build, unified ?v=N stamp
@@ -27,3 +27,5 @@ Naam aur titles: Igrant template branding, badalna Sardar ka manual step
 
 ## Ghaltiyon ka record
 - Workflow file (.github/workflows/change-check.yml) credential mein workflow scope na honay ki wajah se push nahi hui, jaali 7/8 Partly hai. Scope milte hi file push karni hai.
+
+- 2026-12-31: 1024 responsivetesttool defect fix, banner photo About heading/button overlap. Wajah inherited template animation end state, 1100 ke aas paas gap negative tha. Scoped CSS 992-1199px, stamp ?v=2.

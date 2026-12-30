@@ -14,5 +14,6 @@ Scope lock: sirf 10 main pages (home, about-us, services, visa, countries, conta
 | C07 | Animation port | Done, port ki zaroorat nahi pari, code change nahi, stamp ?v=1 hi raha |
 | C08 | Screenshot match | Partly, reference ki lazy tasaveer headless check mein load nahi hotin, live par load hoti hain |
 | C09 | 49 linked pages | Not done, Sardar ka faisla sirf 10 pages publish karo |
+| C10 | 2026-12-31 fix: home About heading/button par banner photo overlap, 992-1199px scoped CSS padding-left 2.5rem sirf .section.about-v1 .about-title-wrapper, stamp ?v=2 | Done, local aur live test report mein |
 
 Licence note: paid Webflow template ho sakti hai, live istemal se pehle licence Sardar ko confirm karni hai. Demo figures asal proof nahi.
