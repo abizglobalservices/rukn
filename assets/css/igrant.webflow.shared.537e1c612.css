@@ -11293,3 +11293,12 @@ ul {
 #w-node-_00ccd862-a35b-4006-d8db-9d2a2419dfed-65b6296f, #w-node-_00ccd862-a35b-4006-d8db-9d2a2419dff0-65b6296f, #w-node-_00ccd862-a35b-4006-d8db-9d2a2419dff3-65b6296f {
   grid-area: span 1 / span 1 / span 1 / span 1;
 }
+
+/* RUKN fix 2026-12-31: banner photo scroll animation ke end state mein
+   992-1199px par About heading aur button ke oopar aa jati thi.
+   Sirf home About title ko thora right rakho, design aur animation waisi hi. */
+@media screen and (min-width: 992px) and (max-width: 1199px) {
+  .section.about-v1 .about-title-wrapper {
+    padding-left: 2.5rem;
+  }
+}
