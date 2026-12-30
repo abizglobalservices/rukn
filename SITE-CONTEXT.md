@@ -2,7 +2,7 @@
 
 ## Site
 Naam: Rukn Partners Shpk, tagline Your Trusted Partner in Albania
-Live link: https://abizglobalservices.github.io/rukn/?v=3
+Live link: https://abizglobalservices.github.io/rukn/?v=4
 Repo: https://github.com/abizglobalservices/rukn
 Platform/hosting: static HTML, GitHub Pages main branch root folder
 Deploy tareeqa: main par push, Pages auto build, unified ?v=N stamp
@@ -29,3 +29,5 @@ Naam aur titles: Rukn Partners Shpk, logo asal YouTube profile photo se, rang na
 - Workflow file (.github/workflows/change-check.yml) credential mein workflow scope na honay ki wajah se push nahi hui, jaali 7/8 Partly hai. Scope milte hi file push karni hai.
 
 - 2026-12-31: 1024 responsivetesttool defect fix, banner photo About heading/button overlap. Wajah inherited template animation end state, 1100 ke aas paas gap negative tha. Scoped CSS 992-1199px, stamp ?v=2.
+
+- 2026-12-31 v4: footer naam cream par cream ghayab tha, navy kiya aur tang column mein lockup wrap; Pages dropdown click par band ho jata tha, hover/focus par khula rakha; About label ko tablet par cream background. Stamp ?v=4.

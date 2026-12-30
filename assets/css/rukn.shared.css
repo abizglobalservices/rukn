@@ -11320,3 +11320,26 @@ ul {
 .rukn-contact-line a{color:inherit;text-decoration:underline}
 @media(max-width:1199px){.main-logo{width:44px!important;height:44px!important}.rukn-brand-name{font-size:.78rem}.rukn-brand-sub{font-size:.47rem;letter-spacing:.08em}}
 @media screen and (min-width:992px) and (max-width:1199px){.section.about-v1 .about-title{text-shadow:0 1px 0 rgba(248,244,232,.85),0 0 12px rgba(248,244,232,.75)}}
+
+/* RUKN fix v4 C13: footer naam cream rang mein cream background par ghayab tha,
+   aur footer column tang honay se tagline kat jati thi. Sirf footer lockup:
+   naam navy, width ki pabandi khatam, tang column mein text logo ke neeche
+   aa jaye ga taake naam aur tagline poori nazar aayen. Header waisa hi. */
+.footer-logo-wrap{max-width:none;flex-wrap:wrap}
+.footer-logo-wrap .rukn-brand-name{color:#0b2341;font-size:.82rem}
+.footer-logo-wrap .rukn-brand-sub{font-size:.48rem;letter-spacing:.07em}
+@media(max-width:1199px){.footer-logo-wrap .rukn-brand-name{font-size:.78rem}.footer-logo-wrap .rukn-brand-sub{font-size:.47rem;letter-spacing:.06em}}
+
+/* RUKN fix v4 C14: Pages dropdown hover par khulta tha lekin click usay band
+   kar deta tha, is liye click par khula nazar nahi aata tha. Sirf nav Pages
+   dropdown: hover aur focus dono par list khuli rahe. */
+.menu-dropdown-wrapper:hover .w-dropdown-list,
+.menu-dropdown-wrapper:focus-within .w-dropdown-list{display:block!important}
+
+/* RUKN fix v4 C15: 992-1199px par About entry par ABOUT US label banner photo
+   ke oopar transparent pill mein aadha parha jata tha. Sirf isi section aur
+   width par label ko cream background do, animation waisi hi. */
+@media screen and (min-width:992px) and (max-width:1199px){
+  .section.about-v1 .title-grid-left{position:relative;z-index:5}
+  .section.about-v1 .taglines-wrap{background-color:#f8f4e8;box-shadow:0 1px 8px rgba(11,35,65,.18)}
+}
