@@ -17,3 +17,5 @@ Scope lock: sirf 10 main pages (home, about-us, services, visa, countries, conta
 | C10 | 2026-12-31 fix: home About heading/button par banner photo overlap, 992-1199px scoped CSS padding-left 2.5rem sirf .section.about-v1 .about-title-wrapper, stamp ?v=2 | Done, local aur live test report mein |
 
 Licence note: paid Webflow template ho sakti hai, live istemal se pehle licence Sardar ko confirm karni hai. Demo figures asal proof nahi.
+| C11 | Rebrand Rukn Partners Shpk: asal logo YouTube profile se, naam/titles 10 pages, rang navy/gold/green/cream, phone +355 68 219 8688, email ruknpartners@gmail.com, address Rruga Gjon Buzuku Tirana, asal social FB/IG/YT, WhatsApp, Webflow credit hata, stamp ?v=3 | Done, reviewer 6/6 Pass, local test 10/10 zero 404/JS/external, overflow 50/50 zero |
+| C12 | 1024 About entry-state overlap: 992-1199px heading wrapper position relative z-index 5, entry aur end dono states overlap 0 naap ke saath | Done, reviewer 6/6 Pass, local test 10/10 zero 404/JS/external, overflow 50/50 zero |
