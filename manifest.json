@@ -635,38 +635,38 @@
   "status": 200,
   "type": "image/svg+xml"
  },
- "https://cdn.prod.website-files.com/688489c194a1ec8ca5ccaba3/css/igrant.webflow.shared.537e1c612.css": {
-  "local": "assets/css/igrant.webflow.shared.537e1c612.css",
+ "https://cdn.prod.website-files.com/688489c194a1ec8ca5ccaba3/css/rukn.rukn.shared.537e1c612.css": {
+  "local": "assets/css/rukn.rukn.shared.537e1c612.css",
   "bytes": 198161,
   "status": 200,
   "type": "text/css"
  },
- "https://cdn.prod.website-files.com/688489c194a1ec8ca5ccaba3/js/webflow.600696a9.c4b2305dfd6511e4.js": {
-  "local": "assets/js/webflow.600696a9.c4b2305dfd6511e4.js",
+ "https://cdn.prod.website-files.com/688489c194a1ec8ca5ccaba3/js/rukn.600696a9.c4b2305dfd6511e4.js": {
+  "local": "assets/js/rukn.600696a9.c4b2305dfd6511e4.js",
   "bytes": 1886,
   "status": 200,
   "type": "text/javascript"
  },
- "https://cdn.prod.website-files.com/688489c194a1ec8ca5ccaba3/js/webflow.da97904f.b1cb4effe21f574c.js": {
-  "local": "assets/js/webflow.da97904f.b1cb4effe21f574c.js",
+ "https://cdn.prod.website-files.com/688489c194a1ec8ca5ccaba3/js/rukn.da97904f.b1cb4effe21f574c.js": {
+  "local": "assets/js/rukn.da97904f.b1cb4effe21f574c.js",
   "bytes": 10934,
   "status": 200,
   "type": "text/javascript"
  },
- "https://cdn.prod.website-files.com/688489c194a1ec8ca5ccaba3/js/webflow.dfaba204.8ff1d2538421dac6.js": {
-  "local": "assets/js/webflow.dfaba204.8ff1d2538421dac6.js",
+ "https://cdn.prod.website-files.com/688489c194a1ec8ca5ccaba3/js/rukn.dfaba204.8ff1d2538421dac6.js": {
+  "local": "assets/js/rukn.dfaba204.8ff1d2538421dac6.js",
   "bytes": 5081,
   "status": 200,
   "type": "text/javascript"
  },
- "https://cdn.prod.website-files.com/688489c194a1ec8ca5ccaba3/js/webflow.schunk.82463e1af18e4702.js": {
-  "local": "assets/js/webflow.schunk.82463e1af18e4702.js",
+ "https://cdn.prod.website-files.com/688489c194a1ec8ca5ccaba3/js/rukn.schunk.82463e1af18e4702.js": {
+  "local": "assets/js/rukn.schunk.82463e1af18e4702.js",
   "bytes": 376902,
   "status": 200,
   "type": "text/javascript"
  },
- "https://cdn.prod.website-files.com/688489c194a1ec8ca5ccaba3/js/webflow.schunk.e0c428ff9737f919.js": {
-  "local": "assets/js/webflow.schunk.e0c428ff9737f919.js",
+ "https://cdn.prod.website-files.com/688489c194a1ec8ca5ccaba3/js/rukn.schunk.e0c428ff9737f919.js": {
+  "local": "assets/js/rukn.schunk.e0c428ff9737f919.js",
   "bytes": 346806,
   "status": 200,
   "type": "text/javascript"
@@ -1319,8 +1319,8 @@
   "status": 200,
   "type": "image/jpeg"
  },
- "https://cdn.prod.website-files.com/695f541d5b057db3300c7a71/69722bc768e3644cd8356d55_Flowzai%20Logo%201.lottie": {
-  "local": "assets/69722bc768e3644cd8356d55_Flowzai Logo 1.lottie",
+ "https://cdn.prod.website-files.com/695f541d5b057db3300c7a71/69722bc768e3644cd8356d55_Rukn Partners%20Logo%201.lottie": {
+  "local": "assets/69722bc768e3644cd8356d55_Rukn Partners Logo 1.lottie",
   "bytes": 1387,
   "status": 200,
   "type": "application/octet-stream"

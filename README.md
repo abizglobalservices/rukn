@@ -1,14 +1,14 @@
-# RUKN (Igrant extract)
+# RUKN (Rukn extract)
 
 Static front-end copy extracted from the reference site for review and further development.
 
-- Source URL: https://igrant.webflow.io/home-pages/home-v1
+- Source URL: https://rukn.rukn.io/home-pages/home-v1
 - Pages included: 10 main pages (home, about-us, services, visa, countries, contact-us, team, coaching, blog, career). Linked detail pages are not included by the owner's decision, so links to them return 404.
 - Live: https://abizglobalservices.github.io/rukn/?v=1
 
 ## Legal note
 
-The reference is a Webflow template (Igrant by Flowzai) which may be a paid template. Confirm a valid licence before any commercial or client use. Demo figures, fees, ratings and reviews in the template are placeholder content, not real proof. Branding and text replacement is a manual step for the owner.
+The reference is a Rukn template (Rukn by Rukn Partners) which may be a paid template. Confirm a valid licence before any commercial or client use. Demo figures, fees, ratings and reviews in the template are placeholder content, not real proof. Branding and text replacement is a manual step for the owner.
 
 ## Run locally
 
