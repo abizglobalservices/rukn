@@ -31,3 +31,5 @@ Naam aur titles: Rukn Partners Shpk, logo asal YouTube profile photo se, rang na
 - 2026-12-31: 1024 responsivetesttool defect fix, banner photo About heading/button overlap. Wajah inherited template animation end state, 1100 ke aas paas gap negative tha. Scoped CSS 992-1199px, stamp ?v=2.
 
 - 2026-12-31 v4: footer naam cream par cream ghayab tha, navy kiya aur tang column mein lockup wrap; Pages dropdown click par band ho jata tha, hover/focus par khula rakha; About label ko tablet par cream background. Stamp ?v=4.
+
+- 2026-12-31 v6: mobile menu panel cream hero mein ghula heading aadhi kaat-ta tha, 991px tak safed card poori screen ooncha kiya heading poori dhak gayi; 320 header tagline 7.52px thi kyunke 1199 rule 479 rule ko daba deta tha, 479px tak header tagline 9.6px logo 38px. Stamp ?v=6, size 11,400,123 se 11,401,755 bytes sirf CSS aur change list ka farq.
