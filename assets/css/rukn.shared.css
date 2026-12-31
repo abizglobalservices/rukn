@@ -12,6 +12,6 @@ html,body{overflow-x:clip}
  .rukn-contact-line{font-size:.85rem;overflow-wrap:anywhere}
  .footer-social-link-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
  .single-social-link-wrap{min-width:0}
- .footer-social-icon-name{overflow-wrap:anywhere}
+ .footer-social-icon-name{white-space:nowrap;font-size:.82rem}
  img{max-width:100%}
 }
