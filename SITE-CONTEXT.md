@@ -2,7 +2,7 @@
 
 ## Site
 Naam: Rukn Partners Shpk, tagline Your Trusted Partner in Albania
-Live link: https://abizglobalservices.github.io/rukn/?v=8
+Live link: https://abizglobalservices.github.io/rukn/?v=10
 Repo: https://github.com/abizglobalservices/rukn
 Platform/hosting: static HTML, GitHub Pages main branch root folder
 Deploy tareeqa: main par push, Pages auto build, unified ?v=N stamp
@@ -39,3 +39,6 @@ Naam aur titles: Rukn Partners Shpk, logo asal YouTube profile photo se, rang na
 
 ## v9 defect round (2026-12-31)
 C33-C41 Done, reviewer 9/9 PASS, live ?v=9. Merged text rendered textContent scan 0, stat jora ONE POINT OF CONTACT/1, PARTNER REGION/ASIA, SERVICE AREAS/13, EMPLOYER COUNTRIES/ALB US CA, ghalat flags 0 (sirf Canada/US flag, baaki text pills), Americas map hataya, country cards neutral business tasaveer, FAQ numbering hatayi, 1024 overflow 0, Pages menu toggle. Country card links egypt se contact-us par.
+
+## v10 counter round (2027-01-01)
+C42-C44 Done, live ?v=10. Sardar hukm par home visa section ka 17% nakli counter hataya, jagah maujooda baray andaaz mein "One bridge" asal mediator text, coordination line waisi hi. Saari site visible percent gintee 0, asal stats 1/ASIA/13/ALB US CA barqarar, stamp ?v=10 kul 791 purana ?v=9 zero.
