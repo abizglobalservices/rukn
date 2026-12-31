@@ -2,7 +2,7 @@
 
 ## Site
 Naam: Rukn Partners Shpk, tagline Your Trusted Partner in Albania
-Live link: https://abizglobalservices.github.io/rukn/?v=7
+Live link: https://abizglobalservices.github.io/rukn/?v=8
 Repo: https://github.com/abizglobalservices/rukn
 Platform/hosting: static HTML, GitHub Pages main branch root folder
 Deploy tareeqa: main par push, Pages auto build, unified ?v=N stamp
@@ -34,4 +34,5 @@ Naam aur titles: Rukn Partners Shpk, logo asal YouTube profile photo se, rang na
 
 - 2026-12-31 v6: mobile menu panel cream hero mein ghula heading aadhi kaat-ta tha, 991px tak safed card poori screen ooncha kiya heading poori dhak gayi; 320 header tagline 7.52px thi kyunke 1199 rule 479 rule ko daba deta tha, 479px tak header tagline 9.6px logo 38px. Stamp ?v=6, size 11,400,123 se 11,401,755 bytes sirf CSS aur change list ka farq.
 
-- 2026-12-31 v7: asal model Third Party Placement Service Provider / Mediator hai, bridge. Offshore businesses ko Pakistan/India partner agencies se jorna, payment aur coordination Rukn ke zariye. Content isi model par, reference aur designer credit ke nishan sweep karke text files mein 0, stamp ?v=7.
+- 2026-12-31 v7: asal model Third Party Placement Service Provider / Mediator hai, bridge. Offshore businesses ko Pakistan/India partner agencies se jorna, payment aur coordination Rukn ke zariye. Content isi model par, reference aur designer credit ke nishan sweep karke text files mein 0, stamp ?v=8.
+- 2026-12-31 v8: merged words space fix, countries heading mukammal, footer/team/about social youtube glyph aur asal YouTube link, Asia targeting Pakistan/India ki jagah (Sardar hukm), services 13 tak barhayi mediator model mein (recruitment mediation, manpower sourcing Asia, employer coordination, documentation coordination, visa mediation, residence permit assistance, business registration, investment consultancy coordination, trade licensing, global trade, business services mediation, study guidance, travel/documentation support), stamp ?v=8.
